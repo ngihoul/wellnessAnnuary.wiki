@@ -41,7 +41,7 @@ Le script peut également être adapté : [script.sh](https://github.com/ngihoul
 ## Service FileService
 Un service FileService a été créé afin de gérer les fichiers.  
 Ce service traite le fichier uploadé et l'enregistre dans le dossier adéquat.  
-Ce service ne possède qu'une méthod : `save()`  
+Ce service ne possède qu'une méthode : `save(uploadedFile, uploadDirectory)`  
   
 Ce service se trouve dans le répertoire [`/annuary/src/Service/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Service)
 
