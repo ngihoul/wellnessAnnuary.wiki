@@ -25,7 +25,7 @@ Afin de supprimer les utilisateurs enregistrés mais non vérifiés par mail apr
 Celle-ci se trouve dans : [`/annuary/src/Command/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Command).  
 Cette commande peut s'exécuter manuellement via le terminal : `php bin/console app:delete:unverified-users`  
   
-Cette commande supprimera toutes les données en base de données liées à un utilisateur qui n'a pas vérifié son adresse mail endéans les 24 heures.  
+Cette commande supprimera toutes les données en base de données liées aux utilisateurs qui n'ont pas vérifié leur adresse mail endéans les 24 heures.  
 De plus, cette commande inscrit le nombre d'utilisateurs supprimés dans le fichier de log : `annuary/var/log`
   
 Elle est aussi utilisée dans le cron job décrit ci-dessous.
