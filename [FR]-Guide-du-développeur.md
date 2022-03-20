@@ -57,3 +57,7 @@ Il se trouve dans le répertoire [`/annuary/src/Twig/`](https://github.com/ngiho
 ## Cache
 Initialement, le site devait utiliser le cache du serveur.  
 Cette fonctionnalité a été abandonnée par manque de temps.
+
+## Paramètres
+Les paramètres sont paramétrés pour fonctionner sur un environnement de DEV.  
+Pour la mise en production, il faut modifier les fichiers [`/annuary/config/services.yaml`](https://github.com/ngihoul/wellnessAnnuary/blob/main/annuary/config/services.yaml)et /[`/annuary/config/packages/twig.yaml`](https://github.com/ngihoul/wellnessAnnuary/blob/main/annuary/config/packages/twig.yaml) en decommentant les paramètres commentés et en commentant les non-commentés.
