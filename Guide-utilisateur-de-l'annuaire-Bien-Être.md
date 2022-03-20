@@ -13,7 +13,7 @@ Le menu de navigation reste toujours accessible en haut de page. Il se compose d
   * d'accéder au formulaire de connexion ou d'inscription
   * à son profil, si on est déjà connecté (un cercle vert indique si vous êtes connecté ou non).
 
-### Module de recherche
+## Module de recherche
 Le module de recherche est toujours accessible : 
 * en haut de la [page d'accueil](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#accueil---)
 * via la loupe dans le [menu de navigation](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#menu-de-navigation)  
