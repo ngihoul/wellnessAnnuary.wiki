@@ -14,16 +14,32 @@ Ce guide a pout but de donner plus d'explications sur certaines pratiques de dé
 * Fichiers Javascript : [`/annuary/assets/js/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/assets/js)
 * Fichiers SCSS (SASS) : [`/annuary/assets/styles/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/assets/styles)
 * Images du design : [`/annuary/public/img/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/img)
-* Images du slider & Photos des prestataires : [`/annuary/public/uploads/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads)
+* Images du slider & photos des prestataires : [`/annuary/public/uploads/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads)
 * Avatars des internautes : [`/annuary/public/uploads/avatar/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads/avatar)
 * Images des catégories : [`/annuary/public/uploads/category/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads/category)
 * Logos des prestataires : [`/annuary/public/uploads/logo/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads/logo)
 * PDF des promotions : [`/annuary/public/uploads/promotions/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/public/uploads/promotions)
 
+## Commande personnalisée
+Afin de supprimer les utilisateurs enregistrés mais non vérifiés par mail après 24h, une commande personnalisée a été créée.  
+Celle-ci se trouve dans : [`/annuary/src/Command/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Command).  
+Cette commande peut s'exécuter manuellement via le terminal : `php bin/console app:delete:unverified-users`  
+  
+Cette commande supprimera toutes les données en base de données liées à un utilisateur qui n'a pas vérifié son adresse mail endéans les 24 heures.  
+De plus, cette commande inscrit le nombre d'utilisateurs supprimés dans le fichier de log : 
+  
+Elle est aussi utilisée dans le cron job décrit ci-dessous.
+
+
 ## Cron jobs
+Un serveur particulier est déployé dans un conteneur à part afin d'exécuter tous les jours à 4h du matin la commande `php bin/console app:delete:unverified-users`  expliqué ci-dessus.
+  
+Afin de modifier la périodicité d'exécution, il faut modifier le fichier [crontab](https://github.com/ngihoul/wellnessAnnuary/blob/main/cron/crontab).  
+  
+Le script peut également être adapté : [script.sh](https://github.com/ngihoul/wellnessAnnuary/blob/main/cron/script.sh)
 
 ## Extension Twig
 
-## Commande personnalisées
+
 
 ## Services
