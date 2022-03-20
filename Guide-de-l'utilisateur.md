@@ -84,7 +84,7 @@ Sur cette page, l'internaute peut :
 L'interface administrateur permet aux administrateurs de :
 * Gérer les catégories
   * Ajouter, Modifier, supprimer
-  * Définir comme cvatégorie du moment
+  * Définir comme catégorie du moment
   * Valider une catégorie
 * Gérer les utilisateurs
 * Gérer le slider
