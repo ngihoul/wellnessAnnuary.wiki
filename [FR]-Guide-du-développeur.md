@@ -1,4 +1,4 @@
-Ce guide a pout but de donner plus d'explications sur certaines pratiques qui sortent des sentiers battus.
+Ce guide a pour but de donner plus d'explications sur certaines pratiques qui sortent des sentiers battus.
 
 ## Stack
 * Docker & Docker-compose
