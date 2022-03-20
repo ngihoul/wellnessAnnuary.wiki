@@ -1,5 +1,3 @@
-# Logbook
-
 ##  3rd December 2021
 * Search for wireframing / prototyping tools
 * Definition of user stories
