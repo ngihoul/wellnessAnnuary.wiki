@@ -48,7 +48,7 @@ En dessous, les prestataires de cette catégorie sont listés : une page contien
 La fiche prestataire reprend : 
 * Le nom, l'adresse complète et le logo en haut de page
 * La description ainsi que la liste des catégories auxquelles est attaché ce prestataire
-* Une carte indiquant où se trouve le prestataire ainsi que ses coordonnées (site internet, téléphone et adresse mail).
+* Une carte indiquant où se trouve le prestataire ainsi que ses coordonnées (site internet, téléphone et adresse mail)  
 * La liste des stages en cours ou à venir
 * La liste des promotions en cours ou à venir
 * Les photos de ce prestataire
