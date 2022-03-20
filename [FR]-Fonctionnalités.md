@@ -1,6 +1,6 @@
 # Priorité 1
-* CU01 Afficher la page du site Bien-Être [x]
-* CU21 Consulter la description d'un service [x]
+- [x] CU01 Afficher la page du site Bien-Être
+* CU21 Consulter la description d'un service
 * CU22 Rechercher des prestataires
 * CU23 Consulter la fiche signalétique d'un prestataire
 * CU24 Consulter les catégories de services d'un prestataire
