@@ -12,12 +12,12 @@
 - [x] CU11 Gérer fiche Prestataire
 - [x] CU12 Tenir à jour sa liste de catégories de services
 - [x] CU15 Gérer fiche Internaute
-# Priorité 4 - 3/4
+# Priorité 4 - 3:heavy_check_mark:/4
 - [x] CU26 Visualiser la localisation sur une carte
 - [ ] CU28 Contacter un prestataire
 - [x] CU51 Gestion des catégories de services
 - [x] CU53 Gestion du service du mois
-# Priorité 5 - 2/4
+# Priorité 5 - 2:heavy_check_mark:/4
 - [ ] CU05 Changer de mot de passe
 - [x] CU13 Ajouter un stage
 - [x] CU14 Ajouter une promotion
