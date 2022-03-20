@@ -1,14 +1,14 @@
-# Priorité 1
+# Priorité 1 :heavy_check_mark:
 - [x] CU01 Afficher la page du site Bien-Être
 - [x] CU21 Consulter la description d'un service
 - [x] CU22 Rechercher des prestataires
 - [x] CU23 Consulter la fiche signalétique d'un prestataire
 - [x] CU24 Consulter les catégories de services d'un prestataire
-# Priorité 2
+# Priorité 2 :heavy_check_mark:
 - [x] CU02 S'inscrire
 - [x] CU03 Confirmer l'inscription
 - [x] CU04 S'authentifier
-# Priorité 3
+# Priorité 3 :heavy_check_mark:
 - [x] CU11 Gérer fiche Prestataire
 - [x] CU12 Tenir à jour sa liste de catégories de services
 - [x] CU15 Gérer fiche Internaute
