@@ -60,3 +60,22 @@ Sur cette même page, le prestataire connecté peut :
 * Ajouter ou supprimer une catégorie
 * Ajouter, modifier ou supprimer un stage
 * Ajouter, modifier ou supprimer une promotion
+
+## Login - /login/
+La page de connexion contient un formulaire classique de connexion (adresse mail et mot de passe).  
+Il est possible de demander que le site se souvienne de l'utilisateur. Ainsi, l'utilisateur n'est pas déconnecté pendant une durée d'1 mois sauf s'il se déconnecte manuellement ou utilise un nettoyeur automatique de données (ex: CCleaner).  
+La page de connexion permet également aux nouveaux utilisateurs de s'inscrire. Dans ce cas, il est redirigé vers la page d'inscription.  
+Cette page contient aussi un lien "Mot de passe oublié ?" qui permet de demander un nouveau mot de passe.  
+
+## Inscription - /register/{customer|provider}
+Un premier écran demande si l'utilisateur souhaite s'inscrire en tant que prestataire de service ou utilisateur particulier. Ensuite, l'utilisateur est redirigé vers le formulaire d'inscription adéquat.  
+L'inscription est validée uniquement après avoir cliqué sur le lien envoyé par mail.
+
+## Profil d'un internaute - /profile/
+Cette page présente le profil d'un internaute.  
+Sur cette page, l'internaute peut : 
+* Se déconnecter
+* Mettre à jour son profil
+* Gérer ses prestataires favoris
+
+## Panneau d'administration
