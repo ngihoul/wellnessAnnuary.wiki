@@ -40,7 +40,7 @@ La page catégories liste toutes les catégories disponibles sur le site.
 Les catégories sont listées par ordre alphabétique.  
 La description de chaque catégorie est affichée ainsi qu'un lien vers tous les prestataires de la catégorie.  
 
-## Détail d'une catégorie - /category/{nom_categorie}/
+## Détail d'une catégorie - /category/{nom_categorie}
 La page de détail d'une catégorie reprend le nom, la description et l'image de présentation de la catégorie en haut de page.  
 En dessous, les prestataires de cette catégorie sont listés : une page contient 10 prestataires et un système de pagination permet de naviguer de page en page.  
 
