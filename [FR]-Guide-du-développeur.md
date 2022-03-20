@@ -53,3 +53,6 @@ Ce service se trouve dans le répertoire [`/annuary/src/Service/`](https://githu
 ## Extension Twig
 Une extension Twig a été créée pour afficher le dropdown menu des catégories.  
 Il se trouve dans le répertoire [`/annuary/src/Twig/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Twig)
+
+## Cache
+Initialement, le site devait utiliser le cache du serveur.  Cette fonctionnalité a été abandonnée par manque de temps.
