@@ -17,6 +17,7 @@ Le menu de navigation reste toujours accessible en haut de page. Il se compose d
 Le module de recherche est toujours accessible : 
 * en haut de la [page d'accueil](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#accueil---)
 * via la loupe dans le [menu de navigation](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#menu-de-navigation)  
+
 Les recherches fonctionnent sur base de 3 critères : 
 * nom d'un prestataire
 * une catégorie
