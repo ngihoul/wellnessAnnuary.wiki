@@ -11,9 +11,9 @@ Ce guide a pout but de donner plus d'explications sur certaines pratiques qui so
 * Cron jobs
 
 ## URLs
-Website : `http://localhost:8000` 
-PHPMyAdmin: `http://localhost:8080`
-Maildev : `http://localhost:8081`
+Website : `http://localhost:8000`  
+PHPMyAdmin: `http://localhost:8080`  
+Maildev : `http://localhost:8081`  
 
 ## Répertoires
 * Fichiers Javascript : [`/annuary/assets/js/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/assets/js)
