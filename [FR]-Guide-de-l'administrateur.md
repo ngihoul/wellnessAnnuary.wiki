@@ -1,0 +1,1 @@
+Quelques conseils à suivre après [l'initialisation](https://github.com/ngihoul/wellnessAnnuary/blob/main/README.md)
