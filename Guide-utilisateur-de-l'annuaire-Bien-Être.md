@@ -78,4 +78,13 @@ Sur cette page, l'internaute peut :
 * Mettre à jour son profil
 * Gérer ses prestataires favoris
 
-## Panneau d'administration
+## Panneau d'administration - /admin/
+L'interface administrateur permet aux administrateurs de :
+* Gérer les catégories
+  * Ajouter, Modifier, supprimer
+  * Définir comme cvatégorie du moment
+  * Valider une catégorie
+* Gérer les utilisateurs
+* Gérer le slider
+  * Ajouter, modifier, supprimer des images
+  * Modifier l'ordre des slides
