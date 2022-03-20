@@ -1,3 +1,5 @@
+# Logbook
+
 ##  3rd December 2021
 * Search for wireframing / prototyping tools
 * Definition of user stories
@@ -48,6 +50,10 @@
 ## 23rd December 2021
 * Creating Hero
   * Front (mobile & desktop)
+* Happy Birthday to me :)
+
+## 25th December 2021
+* Merry Christmas !
 
 ## 27th December 2021
 * Importing localities, postcodes & municipalities into the DB
