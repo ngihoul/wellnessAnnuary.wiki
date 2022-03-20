@@ -33,7 +33,7 @@ Sur cette page, vous retrouvez :
 * Un slider d'images selectionnées par l'administrateur
 * Les 4 derniers prestataires inscrits et vérifiés
 
-## Catégories - /category/
+## Catégories - /category
 La page catégories liste toutes les catégories disponibles sur le site.  
 Les catégories sont listées par ordre alphabétique.  
 La description de chaque catégorie est affichée ainsi qu'un lien vers tous les prestataires de la catégorie.  
@@ -61,7 +61,7 @@ Sur cette même page, le prestataire connecté peut :
 * Ajouter, modifier ou supprimer un stage
 * Ajouter, modifier ou supprimer une promotion
 
-## Login - /login/
+## Login - /login
 La page de connexion contient un formulaire classique de connexion (adresse mail et mot de passe).  
 Il est possible de demander que le site se souvienne de l'utilisateur. Ainsi, l'utilisateur n'est pas déconnecté pendant une durée d'1 mois sauf s'il se déconnecte manuellement ou utilise un nettoyeur automatique de données (ex: CCleaner).  
 La page de connexion permet également aux nouveaux utilisateurs de s'inscrire. Dans ce cas, il est redirigé vers la page d'inscription.  
@@ -71,14 +71,14 @@ Cette page contient aussi un lien "Mot de passe oublié ?" qui permet de demande
 Un premier écran demande si l'utilisateur souhaite s'inscrire en tant que prestataire de service ou utilisateur particulier. Ensuite, l'utilisateur est redirigé vers le formulaire d'inscription adéquat.  
 L'inscription est validée uniquement après avoir cliqué sur le lien envoyé par mail.
 
-## Profil d'un internaute - /profile/
+## Profil d'un internaute - /profile
 Cette page présente le profil d'un internaute.  
 Sur cette page, l'internaute peut : 
 * Se déconnecter
 * Mettre à jour son profil
 * Gérer ses prestataires favoris
 
-## Panneau d'administration - /admin/
+## Panneau d'administration - /admin
 L'interface administrateur permet aux administrateurs de :
 * Gérer les catégories
   * Ajouter, Modifier, supprimer
