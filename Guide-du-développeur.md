@@ -26,20 +26,25 @@ Celle-ci se trouve dans : [`/annuary/src/Command/`](https://github.com/ngihoul/w
 Cette commande peut s'exécuter manuellement via le terminal : `php bin/console app:delete:unverified-users`  
   
 Cette commande supprimera toutes les données en base de données liées à un utilisateur qui n'a pas vérifié son adresse mail endéans les 24 heures.  
-De plus, cette commande inscrit le nombre d'utilisateurs supprimés dans le fichier de log : 
+De plus, cette commande inscrit le nombre d'utilisateurs supprimés dans le fichier de log : `annuary/var/log`
   
 Elle est aussi utilisée dans le cron job décrit ci-dessous.
 
 
 ## Cron jobs
-Un serveur particulier est déployé dans un conteneur à part afin d'exécuter tous les jours à 4h du matin la commande `php bin/console app:delete:unverified-users`  expliqué ci-dessus.
+Un serveur particulier est déployé dans un conteneur Docker afin d'exécuter tous les jours à 4h du matin la commande `php bin/console app:delete:unverified-users` expliquée ci-dessus.
   
 Afin de modifier la périodicité d'exécution, il faut modifier le fichier [crontab](https://github.com/ngihoul/wellnessAnnuary/blob/main/cron/crontab).  
   
 Le script peut également être adapté : [script.sh](https://github.com/ngihoul/wellnessAnnuary/blob/main/cron/script.sh)
 
+## Service FileService
+Un service FileService a été créé afin de gérer les fichiers.  
+Ce service traite le fichier uploadé et l'enregistre dans le dossier adéquat.  
+Ce service ne possède qu'une méthod : `save()`  
+  
+Ce service se trouve dans le répertoire [`/annuary/src/Service/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Service)
+
 ## Extension Twig
-
-
-
-## Services
+Une extension Twig a été créée pour afficher le dropdown menu des catégories.  
+Il se trouve dans le répertoire [`/annuary/src/Twig/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Twig)
