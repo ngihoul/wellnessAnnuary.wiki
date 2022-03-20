@@ -55,4 +55,5 @@ Une extension Twig a été créée pour afficher le dropdown menu des catégorie
 Il se trouve dans le répertoire [`/annuary/src/Twig/`](https://github.com/ngihoul/wellnessAnnuary/tree/main/annuary/src/Twig)
 
 ## Cache
-Initialement, le site devait utiliser le cache du serveur.  Cette fonctionnalité a été abandonnée par manque de temps.
+Initialement, le site devait utiliser le cache du serveur.  
+Cette fonctionnalité a été abandonnée par manque de temps.
