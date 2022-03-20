@@ -20,13 +20,14 @@ Le module de recherche est toujours accessible :
 Les recherches fonctionnent sur base de 3 critères : 
 * nom d'un prestataire
 * une catégorie
-* un lieu  
+* un lieu
+
 Si aucun de ces critères n'est complété, la recherche affiche tous les prestataires.
 
 
 # Pages
 ## Accueil - /
-La page d'accueil est le point d'entré du site Bien-Être.  
+La page d'accueil est le point d'entrée du site Bien-Être.  
 Sur cette page, vous retrouvez : 
 * Le module de recherche principal
 * La catégorie du moment
