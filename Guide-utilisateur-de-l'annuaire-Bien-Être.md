@@ -1,8 +1,7 @@
-# Guide utilisateur de l'annuaire Bien-Être
 Le but de ce wiki est d'aider les utilisateurs à découvrir et comprendre comment utiliser l'annuaire Bien-Être.
 
-## Modules communs
-### Menu de navigation
+# Modules communs
+## Menu de navigation
 Le menu de navigation reste toujours accessible en haut de page. Il se compose de :  
 * Le logo Bien-Être qui permet de revenir à la [page d'accueil](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#accueil---) à tout moment
 * Un lien "Catégories" qui déroule la liste de toutes les [catégories](https://github.com/ngihoul/wellnessAnnuary/wiki/_new#cat%C3%A9gories---category) disponibles sur le site
@@ -25,8 +24,8 @@ Les recherches fonctionnent sur base de 3 critères :
 Si aucun de ces critères n'est complété, la recherche affiche tous les prestataires.
 
 
-## Pages
-### Accueil - /
+# Pages
+## Accueil - /
 La page d'accueil est le point d'entré du site Bien-Être.  
 Sur cette page, vous retrouvez : 
 * Le module de recherche principal
@@ -34,16 +33,16 @@ Sur cette page, vous retrouvez :
 * Un slider d'images selectionnées par l'administrateur
 * Les 4 derniers prestataires inscrits et vérifiés
 
-### Catégories - /category/
+## Catégories - /category/
 La page catégories liste toutes les catégories disponibles sur le site.  
 Les catégories sont listées par ordre alphabétique.  
 La description de chaque catégorie est affichée ainsi qu'un lien vers tous les prestataires de la catégorie.  
 
-### Détail d'une catégorie - /category/{nom_categorie}/
+## Détail d'une catégorie - /category/{nom_categorie}/
 La page de détail d'une catégorie reprend le nom, la description et l'image de présentation de la catégorie en haut de page.  
 En dessous, les prestataires de cette catégorie sont listés : une page contient 10 prestataires et un système de pagination permet de naviguer de page en page.  
 
-### Fiche d'un prestataire - /provider/{id_prestataire}
+## Fiche d'un prestataire - /provider/{id_prestataire}
 La fiche prestataire reprend : 
 * Le nom, l'adresse complète et le logo en haut de page
 * La description ainsi que la liste des catégories auxquelles est attaché ce prestataire
