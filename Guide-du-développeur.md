@@ -1,0 +1,1 @@
+Cette partie décrit les spécifités techniques du projet.
